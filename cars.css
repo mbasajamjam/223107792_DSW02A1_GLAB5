@@ -1,0 +1,19 @@
+.car-image{
+    border: solid;
+}
+
+h1{
+    border: solid;
+    width: fit-content;
+}
+#question{
+    border: solid;
+    width: fit-content;
+}
+
+body{
+    text-align: center;
+}
+h1,#question{
+    text-align: center;
+}
